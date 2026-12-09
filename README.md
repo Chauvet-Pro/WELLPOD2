@@ -2,6 +2,9 @@
 
 ## Software Versions
 
+[V1.00.005 - WELL POD 2](https://github.com/Chauvet-Pro/WELLPOD2/blob/4b0d5aa17db96516cc4c1d4fe2b0e5df19a83b98/firmware/V1.00.005.zip)
+- Activates NFC functions and updates display to new Chauvet standards
+
 [V1.2 - WELL POD 2](https://github.com/Chauvet-Pro/WELLPOD2/blob/538acb8d5a4c5ff5ce17c893c98aa34a37486a75/firmware/V1.2.zip)
 - Matches battery life functionality to maximum output based on hours of operation.
 
